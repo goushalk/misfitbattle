@@ -1,25 +1,5 @@
 # CSSBattle Backend --- Go Rewrite TODO
 
-> Execute this checklist **strictly one step at a time**. Finish, verify
-> and commit the current task before starting the next one.\
-> Do not mark a parent task complete until every child task is complete.
-
-## Rules for using this checklist
-
--   [ ] Work only on the first unchecked item in sequence unless a
-    blocker requires investigation.
--   [ ] Keep Django running as the behavioral reference until the Go
-    replacement is verified.
--   [ ] Do not change the React frontend contract without approval.
--   [ ] Do not modify production data or schema without a backup and
-    rollback plan.
--   [ ] Every endpoint must have tests for success, invalid input,
-    authentication and authorization.
--   [ ] Record unresolved behavior as a question; do not invent business
-    rules.
--   [ ] Commit each completed step with a small, descriptive commit
-    message.
-
 ------------------------------------------------------------------------
 
 # M0 --- Source audit and migration specification
